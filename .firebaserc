@@ -1,0 +1,16 @@
+{
+  "projects": {
+    "agenticai": "agenticai-4143e",
+    "default": "agenticai-4143e"
+  },
+  "targets": {
+    "agenticai-4143e": {
+      "hosting": {
+        "synaptiq": [
+          "synaptiq"
+        ]
+      }
+    }
+  },
+  "etags": {}
+}
